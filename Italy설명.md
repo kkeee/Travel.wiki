@@ -63,11 +63,6 @@ CET (UTC+1) Summer: CEST (UTC+2)
 인터넷도메인 
 .it 
 
-
-홈페이지 
-http://www.palazzochigi.it 
-
-
 ISO 3166-1 
 380 
 
